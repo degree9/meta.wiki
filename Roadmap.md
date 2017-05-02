@@ -6,4 +6,4 @@
 - [ ] v0.5 Docker/Containers
 - [ ] v0.6 V8 Snapshots
 - [ ] v0.7 IPFS
-
+- [ ] v0.8 Material Remixer
