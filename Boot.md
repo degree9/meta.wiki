@@ -7,7 +7,7 @@
 (set-env! :dependencies '[[degree9/meta "0.1.0-SNAPSHOT"]])
 (require '[meta.boot :refer :all])
 
-(initialize)
+(meta)
 ```
 
 > What does initialization do to your project?
