@@ -24,3 +24,20 @@ Project settings can be merged into the boot environment by placing a `.boot` fi
 
 ## Boot Tasks - tasks.boot ##
 Included tasks are automatically loaded into the boot environment. Additional tasks can be auto included by placing the parameters for require in a vector within `tasks.boot`.
+
+***
+
+# Tasks #
+A collection of project tasks are provided to simplify the development process.
+
+> Boot [meta] Pipeline
+>
+> $ boot [project] [develop|[build [client] [server]]] [tests] [ci]
+
+## Project ##
+The `project` task is the first task in a [meta] pipeline.
+
+> What does the project task do?
+>
+> - Load default project files.
+> - Load template file data.
