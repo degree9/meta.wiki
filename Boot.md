@@ -39,5 +39,9 @@ The `project` task is the first task in a [meta] pipeline.
 
 > What does the project task do?
 >
-> - Load default project files.
-> - Load template file data.
+> - Loads a [meta] project and optionally launches a workflow.
+
+> What workflows are supported?
+>
+> - default
+> - develop
