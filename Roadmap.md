@@ -1,5 +1,8 @@
 # Short List #
-- [ ] v0.1 Client/Server
+- [ ] v0.1 
+- - [x] Client/Server via Feathers.js
+- - [x] App Templates
+- - [ ] boot-new Template
 - [ ] v0.2 Material-hl DOM
 - [ ] v0.3 Node.js/Electron Libs
 - [ ] v0.4 Agent/Worker
