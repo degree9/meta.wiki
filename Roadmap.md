@@ -3,10 +3,19 @@
 - - [x] Client/Server via Feathers.js
 - - [x] App Templates
 - - [ ] boot-new Template
-- [ ] v0.2 Material-hl DOM
-- [ ] v0.3 Node.js/Electron Libs
-- [ ] v0.4 Agent/Worker
-- [ ] v0.5 Docker/Containers
-- [ ] v0.6 V8 Snapshots
-- [ ] v0.7 IPFS
-- [ ] v0.8 Material Remixer
+- [ ] v0.2
+- - [ ] Material Design Components
+- - [ ] App Templates
+- - [ ] .hl -> .cljs
+- [ ] v0.3
+- - [ ] nodejs-cljs
+- - [ ] electron-cljs
+- - [ ] boot-electron
+- [ ] v0.4
+- - [ ] Agent/Worker via Feathers.js
+- [ ] v0.5 
+- - [ ] boot-docker
+- [ ] v0.6
+- - [ ] Node.js/Electron V8 Snapshots
+- [ ] v0.7 IPFS/Electron
+- [ ] v0.8 Material Brander
