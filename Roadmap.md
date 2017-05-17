@@ -1,8 +1,8 @@
 # Short List #
-- [ ] v0.1 
+- [x] v0.1 
 - - [x] Client/Server via Feathers.js
 - - [x] App Templates
-- - [ ] boot-new Template
+- - [x] boot-new Template
 - [ ] v0.2
 - - [ ] Material Design Components
 - - [ ] App Templates
