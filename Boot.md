@@ -13,17 +13,31 @@
 > What does initialization do to your project?
 >
 > - Load default environment with project overrides.
-> - Searches root of project for *.boot files. These files can be used to append project settings to the environment.
+> - Searches root of project for *.boot files.
 > - Load tasks into the boot environment.
 
 ## Boot Environment - env.boot ##
-The default boot environment can be configured by placing an environment map inside `env.boot`.
+The boot environment can be configured by placing an environment map inside `env.boot`.
+
+[(meta/boot/environment.edn)](https://github.com/degree9/meta/blob/master/resources/meta/boot/environment.edn) + `env.boot`
+
+The default environment and local environment maps are merged and the result is used as the basis for the project. Any default settings can be replaced within the local project environment.
+
+> Note: The project environment is for replacements to the default environment.
 
 ## Project Settings - *.boot ##
-Project settings can be merged into the boot environment by placing a `.boot` file which matches the environment key inside your project root.
+Project settings can be appended to the boot environment by placing a `.boot` file which matches the environment key inside your project root. ex.`dependencies.boot`
+
+> Note: The project settings are for appending to the default environment.
 
 ## Boot Tasks - tasks.boot ##
-Included tasks are automatically loaded into the boot environment. Additional tasks can be auto included by placing the parameters for require in a vector within `tasks.boot`.
+Included tasks are auto `required` into the project. Additional tasks can be required by placing the parameters for `require` inside a vector within `tasks.boot`.
+
+[(meta/boot/tasks.edn)](https://github.com/degree9/meta/blob/master/resources/meta/boot/tasks.edn) + `tasks.boot`
+
+The default tasks and local tasks are conjoined and the result is `required` within the project. 
+
+> Note: The project tasks are for appending to the default tasks.
 
 ***
 
